@@ -1,4 +1,4 @@
-## Input / Output / Variablen
+### Input / Output / Variablen
 
 ***
 
@@ -9,7 +9,7 @@
 `var Name : Integer = 14;`    <-- Variable definieren und deklarieren
 
 
-## If-Anweisung
+### If-Anweisung
 ***
 ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioniert)
 ```pascal
