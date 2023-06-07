@@ -14,7 +14,7 @@
 
 # If-Anweisung
 
-### **nur if**
+### nur if:
 ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioniert)
 ```pascal
     if x = 5 then
@@ -22,21 +22,25 @@ ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioni
        Readln();
 ```
 
-oder alternativ ohne :
+oder alternativ ohne "Readln();" :
 
 ```pascal
   if x = 5 then
     begin
-       Writeln('glueckwunsch');
-       Writeln('glueckwunsch');
+       Writeln('ausgabe0');
+       Writeln('ausgabe1');
     end;
 ```
-### **if else**
+### if / else if / else:
+
+Wenn mit "else" gearbeitet wird, darf erst an den letzten Befehl ein Simikolon
 
 ```pascal
      if x = 5
-        Writeln('Hallo')
+        Writeln('ausgabe0')
+     else if x = 6
+        Writeln('ausgabe1')
      else
-         Writeln('Buongiorno!');
+         Writeln('ausgabe2');
 ```
 
