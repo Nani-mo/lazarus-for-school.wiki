@@ -2,11 +2,11 @@ Welcome to the lazarus-for-school wiki!
 
 ***
 
-Writeln();                  <-- schreiben
+`Writeln();`                  <-- schreiben
 
-Readln();                   <-- lesen
+`Readln();`                   <-- lesen
 
-var Name : Integer = 14;    <-- Variable definieren und deklarieren
+`var Name : Integer = 14;`    <-- Variable definieren und deklarieren
 
 
 If-Anweisung
