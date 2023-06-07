@@ -17,14 +17,19 @@
 <br />
 
 ## nur if:
-ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioniert)
+
+### Einfaches if
+
 ```pascal
     if x = 5 then
        Writeln('');
        Readln();
 ```
+das "Readln();" ist notwendig, falls sich das Programm sofort schließt
 
-oder alternativ ohne "Readln();" :
+<br />
+
+### Alternativ ohne "Readln();"
 
 ```pascal
   if x = 5 then
@@ -33,12 +38,13 @@ oder alternativ ohne "Readln();" :
        Writeln('ausgabe1');
     end;
 ```
+"begin" und "end" geben den Bereich der if Bedingung an
 
 <br />
 
 ## if / else if / else:
 
-Wenn mit "else" gearbeitet wird, darf erst an den letzten Befehl ein Simikolon
+### Einfache Version
 
 ```pascal
      if x = 5
@@ -48,9 +54,12 @@ Wenn mit "else" gearbeitet wird, darf erst an den letzten Befehl ein Simikolon
      else
          Writeln('ausgabe2');
 ```
-AUSFÜHRLICHE VERSION <br />
-wenn mit "begin" und "end" gearbeiet wird, dann kommt nur an das letzte "end;" ein Simikolon <br />
-ein "else" ist in diesem Konstrukt nicht von nöten
+wenn mit "else" gearbeitet wird, darf erst an den letzten Befehl ein Simikolon
+
+<br />
+
+### Ausfühliche Version
+
 ```pascal
    if x = 5 then
       begin
@@ -66,6 +75,8 @@ ein "else" ist in diesem Konstrukt nicht von nöten
          Writeln('ausgabe3');
       end;
 ```
+wenn mit "begin" und "end" gearbeiet wird, dann kommt nur an das letzte "end;" ein Simikolon <br />
+ein "else" ist in diesem Konstrukt nicht von nöten
 
 <br />
 
