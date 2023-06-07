@@ -44,3 +44,17 @@ Wenn mit "else" gearbeitet wird, darf erst an den letzten Befehl ein Simikolon
          Writeln('ausgabe2');
 ```
 
+### if mit "and" / "or"
+
+```pascal
+     if (x = 5) and (x = 6) then
+        begin
+           Writeln(ausgabe0);
+           Writeln(ausgabe1);
+        end;
+        
+```
+
+
+
+
