@@ -10,16 +10,15 @@ Welcome to the lazarus-for-school wiki!
 
 
 If-Anweisung
--------------------------------------
-
+***
+ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioniert)
 ```pascal
     if x = 5 then
         Writeln('');
         Readln();
 ```
 
-oder alternativ:
-
+oder alternativ ohne :
 
 ```pascal
   if x = 5 then
