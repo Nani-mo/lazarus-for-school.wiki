@@ -1,0 +1,1 @@
+der stuff gilt für FreePascal
