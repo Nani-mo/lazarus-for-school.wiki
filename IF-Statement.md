@@ -1,17 +1,3 @@
-# Output / Input / Variablen
-
-
-
-`Writeln();`                  <-- schreiben
-
-`Readln();`                   <-- lesen
-
-`var Name : Integer = 14;`    <-- Variable definieren und deklarieren
-
-
-<br />
-
-
 # If-Anweisung
 
 <br />
