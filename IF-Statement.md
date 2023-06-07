@@ -72,7 +72,7 @@ wenn mit "else" gearbeitet wird, darf erst an den letzten Befehl ein Simikolon
          Writeln('ausgabe3');
       end;
 ```
-wenn mit "begin" und "end" gearbeiet wird, dann kommt nur an das letzte "end;" ein Simikolon <br />
+wenn mit "begin" und "end" gearbeitet wird, dann kommt nur an das letzte "end;" ein Simikolon <br />
 ein "else" ist in diesem Konstrukt nicht von nöten
 
 <br />
