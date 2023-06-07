@@ -1,6 +1,6 @@
-### Input / Output / Variablen
+# Input / Output / Variablen
 
-***
+
 
 `Writeln();`                  <-- schreiben
 
@@ -9,10 +9,12 @@
 `var Name : Integer = 14;`    <-- Variable definieren und deklarieren
 
 
+<br />
 
 
-### If-Anweisung
-***
+# If-Anweisung
+
+### nur if
 ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioniert)
 ```pascal
     if x = 5 then
@@ -29,3 +31,5 @@ oder alternativ ohne :
          Writeln('glueckwunsch');
      end;
 ```
+### if else
+
