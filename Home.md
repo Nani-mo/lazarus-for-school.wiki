@@ -12,6 +12,6 @@ var Name : Integer = 14;    <-- Variable definieren und deklarieren
 If-Anweisung
 -------------------------------------
 
-`if x = 5 then__
-   Writeln('');__
+`if x = 5 then<br />
+   Writeln('');<br />
    Readln();`
