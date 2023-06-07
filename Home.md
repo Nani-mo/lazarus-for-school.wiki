@@ -2,7 +2,7 @@ Welcome to the lazarus-for-school wiki!
 
 ***
 
-`pascal Writeln();`                  <-- schreiben
+`pascal``Writeln();`                  <-- schreiben
 
 `Readln();`                   <-- lesen
 
