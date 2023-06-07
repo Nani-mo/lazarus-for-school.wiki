@@ -16,6 +16,21 @@
 
 <br />
 
+## Operatoren:
+
+<br />
+
+`=`  <-- gleich
+
+`<`  <-- kleiner als
+
+`>`  <-- größer als
+
+`<=` <-- kleiner gleich
+
+`>=` <-- größer gleich
+
+
 ## nur if:
 
 ### Einfaches if
@@ -80,7 +95,8 @@ ein "else" ist in diesem Konstrukt nicht von nöten
 
 <br />
 
-## if mit "and" / "or"
+## if mit "and" / "or":
+<br />
 
 ```pascal
      if (x = 5) and (x = 6) then
@@ -91,10 +107,9 @@ ein "else" ist in diesem Konstrukt nicht von nöten
      else if (x >= 7) or (x < 3) then
         begin
            Writeln(ausgabe2);
-        end;
-        
+        end;    
 ```
-
+"and" / "or" / "xor" / "xand" funktionieren simultan zu den Logigattern
 
 
 
