@@ -1,1 +1,0 @@
-writeln('It´s a trap')
