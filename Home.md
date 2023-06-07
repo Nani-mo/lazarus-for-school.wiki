@@ -1,6 +1,6 @@
 Welcome to the lazarus-for-school wiki!
 ---------------------------------------------------
-Writeln():                  <-- schereiben
+Writeln();                  <-- schreiben
 
 Readln();                   <-- lesen
 
