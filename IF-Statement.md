@@ -1,7 +1,3 @@
-# If-Anweisung
-
-<br />
-
 ## Operatoren:
 
 <br />
