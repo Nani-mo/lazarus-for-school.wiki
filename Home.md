@@ -2,7 +2,7 @@ Welcome to the lazarus-for-school wiki!
 
 ***
 
-`pascal: Writeln();`                  <-- schreiben
+`Writeln();`                  <-- schreiben
 
 `Readln();`                   <-- lesen
 
@@ -13,7 +13,18 @@ If-Anweisung
 -------------------------------------
 
 ```pascal
-if x = 5 then
-   Writeln('');
-   Readln();
+    if x = 5 then
+        Writeln('');
+        Readln();
+```
+
+oder alternativ:
+
+
+```pascal
+  if x = 5 then
+     begin
+         Writeln('glueckwunsch');
+         Writeln('glueckwunsch');
+     end;
 ```
