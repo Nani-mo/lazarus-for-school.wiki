@@ -1,4 +1,4 @@
-## Operatoren:
+# Operatoren:
 
 <br />
 
@@ -13,7 +13,7 @@
 `>=` <-- größer gleich
 
 
-## nur if:
+# nur if:
 
 ### Einfaches if
 
@@ -39,7 +39,7 @@ das "Readln();" ist notwendig, falls sich das Programm sofort schließt
 
 <br />
 
-## if / else if / else:
+# if / else if / else:
 
 ### Einfache Version
 
@@ -77,7 +77,7 @@ ein "else" ist in diesem Konstrukt nicht von nöten
 
 <br />
 
-## if mit "and" / "or":
+# if mit "and" / "or":
 <br />
 
 ```pascal
