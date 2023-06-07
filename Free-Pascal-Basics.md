@@ -14,22 +14,29 @@
 
 # If-Anweisung
 
-### nur if
+### **nur if**
 ein einfaches if (das Readln ist notwendig, damit das Programm richtig funktioniert)
 ```pascal
     if x = 5 then
-        Writeln('');
-        Readln();
+       Writeln('');
+       Readln();
 ```
 
 oder alternativ ohne :
 
 ```pascal
   if x = 5 then
-     begin
-         Writeln('glueckwunsch');
-         Writeln('glueckwunsch');
-     end;
+    begin
+       Writeln('glueckwunsch');
+       Writeln('glueckwunsch');
+    end;
 ```
-### if else
+### **if else**
+
+```pascal
+     if x = 5
+        Writeln('Hallo')
+     else
+         Writeln('Buongiorno!');
+```
 
