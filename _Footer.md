@@ -1,1 +1,1 @@
-der stuff gilt für FreePascal
+der stuff gilt für FreePascal mit der IDE Lazarus
