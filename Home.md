@@ -6,7 +6,7 @@ Readln();                   <-- lesen
 
 var Name : Integer = 14;    <-- Variable definieren und deklarieren
 
-==================================================
+
 If-Anweisung
 --------------------------------------------------
 
