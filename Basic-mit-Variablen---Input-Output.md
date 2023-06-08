@@ -21,7 +21,7 @@
 Writeln('Huso', chr(10), 420, 69);
 
 ```
-mit Komma können verschiedne Outputs aneinander gehängt werden
+mit Komma können verschiedene Outputs aneinander gehängt werden
 <br />
 ### Ausgabe
 ```
