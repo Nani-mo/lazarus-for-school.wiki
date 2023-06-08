@@ -85,7 +85,7 @@ ein "else" ist in diesem Konstrukt nicht von nöten
         begin
            Writeln(ausgabe0);
            Writeln(ausgabe1);
-        end;
+        end
      else if (x >= 7) or (x < 3) then
         begin
            Writeln(ausgabe2);
