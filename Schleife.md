@@ -1,7 +1,7 @@
 #  while do
 
 
-´´´pascal
+```pascal
 
 x := 0;
   while x <= 10 do
@@ -9,8 +9,8 @@ x := 0;
     writeln(x);
     x += 1;
   end;
-´´´
 
+```
 
 ###Ausgabe
 ```
