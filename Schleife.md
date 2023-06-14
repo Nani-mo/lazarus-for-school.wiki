@@ -1,6 +1,8 @@
 #  while do
 
+
 ´´´pascal
+
 x := 0;
   while x <= 10 do
   begin
@@ -8,6 +10,7 @@ x := 0;
     x += 1;
   end;
 ´´´
+
 
 ###Ausgabe
 ```
