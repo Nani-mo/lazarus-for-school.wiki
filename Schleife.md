@@ -12,7 +12,7 @@ x := 0;
 
 ```
 
-Die while Schleife gibt solange 
+Die while Schleife gibt die Variable x aus, solange sie kleiner als 10 ist
 
 ### Ausgabe
 ```
@@ -26,5 +26,4 @@ Die while Schleife gibt solange
 7
 8
 9
-10
 ```
