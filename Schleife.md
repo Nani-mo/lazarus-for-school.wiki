@@ -7,10 +7,12 @@ x := 0;
   while x <= 10 do
   begin
     writeln(x);
-    x += 1;
+    x += 1;        //addiert 1 zur variable x
   end;
 
 ```
+
+Die while Schleife gibt solange 
 
 ### Ausgabe
 ```
