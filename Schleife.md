@@ -27,3 +27,6 @@ Die while Schleife gibt die Variable x aus, solange sie kleiner als 10 ist
 8
 9
 ```
+
+# for to
+
