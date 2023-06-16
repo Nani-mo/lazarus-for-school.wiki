@@ -1,4 +1,4 @@
-#  while do
+#  while do loop
 
 
 ```pascal
@@ -28,12 +28,55 @@ Die while Schleife gibt die Variable x aus, solange sie kleiner als 10 ist
 9
 ```
 
-# for to
+# for to loop
 
-````pascal
-for i := 0 to 7 do
+
+### normale for Schleife
+
+```pascal
+
+for i := 0 to 7 do  // 
   begin
     writeln(i);
   end;
 
+```
+
+
+### Ausgabe
+
+```
+0
+1
+2
+3
+4
+5
+6
+7
+```
+
+### umgekehrte for Schleife
+
+```pascal
+
+for i := 0 downto 7 do  // das 'downto' kehrt die Zahlenfolge um
+  begin
+    writeln(i);
+  end;
+
+```
+die for Schleife kann nicht in den negativen Zahlenbereich zählen
+
+### Ausgabe
+
+```
+7
+6
+5
+4
+3
+2
+1
+0
 ```
