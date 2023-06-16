@@ -1,4 +1,4 @@
-#  while loop
+#  while Schleife
 
 
 ```pascal
@@ -28,7 +28,7 @@ Die while Schleife gibt die Variable x aus, solange sie kleiner als 10 ist
 9
 ```
 
-# for loop
+# for Schleife
 
 
 ### normale for Schleife
@@ -55,6 +55,9 @@ for i := 0 to 7 do  // dem i muss vorher kein Wert zugewiesen werden
 6
 7
 ```
+
+<br/>
+<br/>
 
 ### umgekehrte for Schleife
 
