@@ -28,3 +28,7 @@ mit Komma können verschiedene Outputs aneinander gehängt werden
 Huso
 42069
 ```
+
+# Abkürzungen
+
+`x += 1` ist das gleiche wie `x := x + 1`
