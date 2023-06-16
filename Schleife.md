@@ -35,7 +35,7 @@ Die while Schleife gibt die Variable x aus, solange sie kleiner als 10 ist
 
 ```pascal
 
-for i := 0 to 7 do  // 
+for i := 0 to 7 do  // dem i muss vorher kein Wert zugewiesen werden
   begin
     writeln(i);
   end;
