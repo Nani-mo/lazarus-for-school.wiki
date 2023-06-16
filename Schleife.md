@@ -30,3 +30,10 @@ Die while Schleife gibt die Variable x aus, solange sie kleiner als 10 ist
 
 # for to
 
+````pascal
+for i := 0 to 7 do
+  begin
+    writeln(i);
+  end;
+
+```
