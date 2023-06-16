@@ -1,1 +1,0 @@
-alle Code-Blöcke sind nur ausschnitte und werden dementsprechend nicht alleinstehend funktionieren.
