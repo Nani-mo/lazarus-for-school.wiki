@@ -87,11 +87,10 @@ die for Schleife kann nicht in den negativen Zahlenbereich zählen
 # repeat until Schleife
 
 ```pascal
-
-  repeat
-    writeln(x);
-    x += 1;
-  until x = 6;
+repeat
+   writeln(x);
+   x += 1;
+until x = 6;
 
 ```
 
