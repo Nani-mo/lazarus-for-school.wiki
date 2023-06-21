@@ -83,3 +83,28 @@ die for Schleife kann nicht in den negativen Zahlenbereich zählen
 1
 0
 ```
+
+# repeat until Schleife
+
+```pascal
+
+  repeat
+    writeln(x);
+    x += 1;
+  until x = 6;
+
+```
+
+Die Schleigfe wird solange wiederholt, bis x den Wert 6 angenommen hat.
+
+### Ausgabe
+
+```
+0
+1
+2
+3
+4
+5
+```
+Die 6 ist nicht dabei, da die Schleife vorher beendet wird, bevor eine 6 geschrieben werden kann.
