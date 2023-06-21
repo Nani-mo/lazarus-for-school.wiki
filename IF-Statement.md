@@ -18,9 +18,11 @@
 ### Einfaches if
 
 ```pascal
-    if x = 5 then
-       Writeln('');
-       Readln();
+
+if x = 5 then
+   Writeln('');
+   Readln();
+
 ```
 das "Readln();" ist notwendig, falls sich das Programm sofort schließt
 
