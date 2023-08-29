@@ -38,9 +38,3 @@ Huso
 `x *= 1` <--  ist das gleiche wie  --> `x := x * 1`  <-- multipliziert 1 zu x
 
 `x /= 2` <--  ist das gleiche wie  --> `x := x / 2`  <-- dividiert x von 2   ---   x muss bei einer Division den Datentyp 'Double' haben
-
-
-# Funktionen / Prozeduren
-
-
-
