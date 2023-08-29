@@ -3,7 +3,7 @@
 ```pascal
 program wiki_test;
 
-procedure mache_dies;
+procedure mache_dies;   //das ist eine Funktion
 begin
 
    Writeln('Ausgabe 1');
@@ -11,7 +11,7 @@ begin
 
 end;
 
-procedure mache_jenes;
+procedure mache_jenes;  //das ist eine Funktion
 begin
 
    Writeln('Ausgabe 3');
@@ -19,11 +19,25 @@ begin
 
 end;
 
-begin
+begin          //hier beginnt das Hauptprogramm
 
    mache_jenes;
    mache_dies;
   
 end.
 ```
+In Funktionen kann man mehrere Anweisung wie z.B. "Writeln" zusammenfassen und zum Schluss mehrfach ausführen. <br/>
+Die Funktionen die man in dem Hauptprogram verwendet, müssen über dem Haupprogramm bereits zu finden sein.
+
+
+### Ausgabe
+
+```
+Ausgabe3
+Ausgabe4
+Ausgabe1
+Ausgabe2
+```
+
+# Übergabewerte
 
