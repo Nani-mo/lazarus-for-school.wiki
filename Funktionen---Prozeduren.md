@@ -41,3 +41,23 @@ Ausgabe2
 
 # Übergabewerte
 
+```Pascal
+
+program wiki_test;
+
+procedure mache_jenes;  //das ist eine Funktion
+begin
+
+   Writeln('Ausgabe 3');
+   Writeln('Ausgabe 4');
+
+end;
+
+begin          //hier beginnt das Hauptprogramm
+
+   mache_jenes(x, y Integer);
+  
+end.
+
+
+```
