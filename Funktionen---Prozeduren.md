@@ -27,7 +27,7 @@ begin          //hier beginnt das Hauptprogramm
 end.
 ```
 In Funktionen kann man mehrere Anweisung wie z.B. "Writeln" zusammenfassen und zum Schluss mehrfach ausführen. <br/>
-Die Funktionen die man in dem Hauptprogram verwendet, müssen über dem Haupprogramm bereits zu finden sein.
+Die Funktionen die man in dem Hauptprogramm verwendet, müssen über dem Hauptprogramm bereits zu finden sein.
 
 
 ### Ausgabe
