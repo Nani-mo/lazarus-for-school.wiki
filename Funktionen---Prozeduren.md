@@ -47,7 +47,8 @@ program wiki_test;
 
 var x, y : Integer;
 
-procedure mache_jenes(x, y : Integer);  //das ist eine Funktion
+//das ist eine Funktion
+procedure mache_jenes(x, y : Integer);   //<-- Übergabewerte muss man in der Funktion dklarieren
 begin
 
    Writeln(x);
@@ -57,8 +58,11 @@ end;
 
 begin          //hier beginnt das Hauptprogramm
 
+   x := 420
+   y := 69
    mache_jenes(x, y);
    Readln();
+
 end.
 
 
