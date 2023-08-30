@@ -45,18 +45,20 @@ Ausgabe2
 
 program wiki_test;
 
-procedure mache_jenes;  //das ist eine Funktion
+var x, y : Integer;
+
+procedure mache_jenes(x, y : Integer);  //das ist eine Funktion
 begin
 
-   Writeln('Ausgabe 3');
-   Writeln('Ausgabe 4');
+   Writeln(x);
+   Writeln(y);
 
 end;
 
 begin          //hier beginnt das Hauptprogramm
 
-   mache_jenes(x, y Integer);
-  
+   mache_jenes(x, y);
+   Readln();
 end.
 
 
