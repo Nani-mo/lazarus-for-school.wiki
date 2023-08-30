@@ -1,2 +1,22 @@
-# basic-Befehle
+# Basic Befehle der Blockgrafik
+
+`start_grafik(Name der Zeichnung, X-Koordinate, Y-Koordinate, Start-Richtung);` <br/>
+Funktion, die letztlich im Hauptprogramm steckt. Start Richtung kann "oben", "unten", "rechts", "links" oder für den ganz verrückten Spaß "null" sein. Bei "null" wird eine Zufallsrichtung ausgewählt. Die Koordinaten reichen bei X von 1-80 und bei Y von 1-50. 
+<br/><br/><br/>
+ 
+
+
+
+`drehe_links;` Funktion für die Drehung des Pfeiles nach links. <br/><br/>
+`schritt_vor;` Funktion für die Vorwärtsbewegung um ein Kästchen in die momentan ausgelegte Richtung. <br/><br/>
+`zeichne(farbe);` Funktion um das Kästchen auf dem man sich befinden einzufärben. Mögliche Farben sind hierbei: "<font color="red">**rot**</font>", "**gelb**", "**gruen**", "**blau**", "**weiss**", "**schwarz**", "**tuerkis**", "**magenta**", "**orange**" und dann noch Pseudofarben wie "**hintergrund**" und "**Rand**".
+
+
+
+
+
+
+
+
+
 
