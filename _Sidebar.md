@@ -1,0 +1,1 @@
+da stand, dass ich kann eine custom sidebar erstellen aber ich weis nicht was ich da reinschreiben soll
