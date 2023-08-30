@@ -9,7 +9,8 @@ Funktion, die letztlich im Hauptprogramm steckt. Start Richtung kann "oben", "un
 
 `drehe_links;` Funktion für die Drehung des Pfeiles nach links. <br/><br/>
 `schritt_vor;` Funktion für die Vorwärtsbewegung um ein Kästchen in die momentan ausgelegte Richtung. <br/><br/>
-`zeichne(farbe);` Funktion um das Kästchen auf dem man sich befinden einzufärben. Mögliche Farben sind hierbei: "<font color="red">**rot**</font>", "**gelb**", "**gruen**", "**blau**", "**weiss**", "**schwarz**", "**tuerkis**", "**magenta**", "**orange**" und dann noch Pseudofarben wie "**hintergrund**" und "**Rand**".
+`zeichne(farbe);` Funktion um das Kästchen auf dem man sich befinden einzufärben. Mögliche Farben sind hierbei: "**rot**", "**gelb**", "**gruen**", "**blau**", "**weiss**", "**schwarz**", "**tuerkis**", "**magenta**", "**orange**" und dann noch Pseudofarben wie "**hintergrund**" und "**Rand**". <br/><br/>
+`Zufall(Untergrenze, Obergrenze);`Diese Funktion kann dir in einem angegebenen Bereich eine Zufallszahl herausgeben.
 
 
 
