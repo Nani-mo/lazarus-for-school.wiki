@@ -68,7 +68,6 @@ end.
 
 ```
 
-
 ### Ausgabe
 
 
@@ -76,3 +75,37 @@ end.
 420
 69
 ```
+
+# Rückgabewert
+
+```pascal
+
+program wiki_test;
+
+var x, y, z : Integer;
+
+//das ist eine Funktion
+function mache_jenes(x, y : Integer) : Integer;   //<-- Integer beschreibt den datentypen des Rueckgabewertes
+begin
+
+   Writeln(x);
+   Writeln(y);
+
+   z := 187;
+   exit(z);  // <-- in die Klammer kommt der Rueckgabewert
+end;
+
+begin          //hier beginnt das Hauptprogramm
+
+   x := 420;
+   y := 69;
+   z := mache_jenes(x, y);
+   Writeln(z);
+   Readln();
+
+end.
+
+
+
+```
+
