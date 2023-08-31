@@ -58,8 +58,8 @@ end;
 
 begin          //hier beginnt das Hauptprogramm
 
-   x := 420
-   y := 69
+   x := 420;
+   y := 69;
    mache_jenes(x, y);
    Readln();
 
