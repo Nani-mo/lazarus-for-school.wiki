@@ -104,10 +104,8 @@ begin          //hier beginnt das Hauptprogramm
    Readln();
 
 end.
-
-
-
 ```
+
 ### Ausgabe
 
 ```
