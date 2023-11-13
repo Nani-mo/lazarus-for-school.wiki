@@ -85,7 +85,7 @@ program wiki_test;
 var x, y, z : Integer;
 
 //das ist eine Funktion
-function mache_jenes(x, y : Integer) : Integer;   //<-- Integer beschreibt den datentypen des Rueckgabewertes
+function mache_jenes(x, y : Integer);   //<-- Integer beschreibt den datentypen des Rueckgabewertes
 begin
 
    Writeln(x);
