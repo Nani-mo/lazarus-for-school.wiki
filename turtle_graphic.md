@@ -26,6 +26,8 @@ In den Variablen ist die Farbe gespeichert, welche links, rechts, vor und unter 
 mögliche Ausgaben: ( `rand`, `[alle Farben ohne '']` )<br/>
 Farben haben den Tatentyp `Tfarbe`
 
+`Blickrichtung`
+
 
 
 
