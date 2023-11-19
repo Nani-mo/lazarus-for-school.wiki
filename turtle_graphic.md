@@ -22,11 +22,12 @@ Funktion, die letztlich im Hauptprogramm steckt. Start Richtung kann "oben", "un
 
 `platzfarbe`       <-------  unter dem Pfeil
 
-In den Variablen ist die Farbe gespeichert, welche links, rechts, vor und unter dem Pfeil ist<br/>
+In den Variablen ist die Farbe gespeichert, welche links, rechts, vor und unter dem Pfeil ist.<br/>
+Wenn der Pfeil vor dem Rand steht, ist in `farbe_vorn` der Wert: `Rand` gesepeichert.<br/>
 mögliche Ausgaben: ( `rand`, `[alle Farben ohne '']` )<br/>
 Farben haben den Tatentyp `Tfarbe`
 
-`Blickrichtung`
+`Blickrichtung`   <------- 
 
 
 
